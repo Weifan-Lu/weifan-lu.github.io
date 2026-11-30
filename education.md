@@ -3,7 +3,7 @@ layout: default
 ---
 ## Academic positions
 ### The University of Tokyo, Tokyo, Japan  
-2026/12 - present
+2026/12 - present\
 JSPS Postdoctoral Fellow\
 Advisor: Satoshi Ide 
 
