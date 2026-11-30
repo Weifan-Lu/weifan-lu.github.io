@@ -2,8 +2,13 @@
 layout: default
 ---
 ## Academic positions
-### Universit ́e Grenoble-Alpes, Grenoble, France
-2025/12 - present\
+### The University of Tokyo, Tokyo, Japan  
+2026/12 - present
+JSPS Postdoctoral Fellow\
+Advisor: Satoshi Ide 
+
+### Université Grenoble-Alpes, Grenoble, France
+2025/12 - 2026/12\
 CNRS Postdoctoral Fellow\
 Advisor: Nikolai Shapiro
 
