@@ -23,7 +23,7 @@ I am interested in observational seismology and earthquake physics.
 ### [CV](./Weifan_Lu_CV_202610.pdf)
 * * *
 ## News and Events
-**[2026.11] I gave a talk at IPGP, Paris, France**
+**[2026.11] I gave a talk at IPGP, Paris, France**\
 Many thanks to the IPGP Seismology Group for hosting me, and especially to Dr. Gaspard Farge for the kind invitation and fruitful discussions.
 
 **[2026.09] Preprint paper at [EarthArXiv](https://eartharxiv.org/repository/view/15186/) (Magma supply)**
