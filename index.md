@@ -1,5 +1,5 @@
 ## About me:
-I am currently a JSPS Postdoctoral Fellow in the Department of Earth and Planetary Science at the University of Tokyo, Japan, working with [Satoshi Ide](https://www.s.u-tokyo.ac.jp/en/people/ide_satoshi/).
+I am currently a JSPS Postdoctoral Fellow in the Department of Earth and Planetary Science at the University of Tokyo, Japan, working with Prof. [Satoshi Ide](https://www.s.u-tokyo.ac.jp/en/people/ide_satoshi/).
 
 Before joining UTokyo, I was a CNRS postdoctoral fellow at ISTerre, France (2025–2026), working with Prof. [Nikolai Shapiro](https://sites.google.com/view/nikolai-shapiro-web-site/accueil/nikolai-shapiro-cv). 
 
