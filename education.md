@@ -83,9 +83,10 @@ Longmenshan Array of small Array, 50 short-period seismometers (2018/11-2020/06)
 * I serve as reviewer for multiple journals, including:\
 *Geophysical Research Letters*, 2026-now\
 *Journal of Geophysical Research: Solid Earth*, 2024-now\
+*Journal of Geophysical Research: Machine Learning and Computation*, 2026-now\
 *Seismological Research Letters*, 2022-now\
 *Earth, Planets and Space*, 2026-now\
-*Earthquake Science*, 2025-now
+*Earthquake Science*, 2025-now\
 *Scientific Data*, 2026-now
 
 
