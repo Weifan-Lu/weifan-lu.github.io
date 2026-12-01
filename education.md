@@ -35,6 +35,9 @@ Advisor: Han Yue & Lian Xue
 
 ## Awards
 ### 2026
+European Commission’s Seal of Excellence, European Commission
+
+### 2025
 JSPS Postdoctoral Fellowship, Japan
 
 ### 2024  
