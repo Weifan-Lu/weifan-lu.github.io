@@ -26,7 +26,7 @@ I am interested in observational seismology and earthquake physics.
 **[2026.11] I gave a talk at IPGP, Paris, France**\
 Many thanks to the IPGP Seismology Group for hosting me, and especially to Dr. Gaspard Farge for the kind invitation and fruitful discussions.
 
-**[2026.10] Our California tremor dataset has been included in the [Slow Earthquake Database](https://eqdb.sakura.ne.jp/)**\
+**[2026.10] Our [California tremor](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120742) dataset has been included in the [Slow Earthquake Database](https://eqdb.sakura.ne.jp/)**
 
 **[2026.09] Preprint paper at [EarthArXiv](https://eartharxiv.org/repository/view/15186/) (Magma supply)**
 
