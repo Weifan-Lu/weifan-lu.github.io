@@ -20,7 +20,7 @@ I am interested in observational seismology and earthquake physics.
 ### [Research](./research.html)  
 ### [Publications](./publications.html)  
 ### [Presentations](./presentations.html)  
-### [CV](./Weifan_Lu_CV_202610.pdf)
+### [CV](./Weifan_Lu_202612.pdf)
 * * *
 ## News and Events
 **[2026.11] I gave a talk at IPGP, Paris, France**\
