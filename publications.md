@@ -6,8 +6,6 @@ layout: default
 **Lu, W<sup>`*`</sup>**., Shapiro, N. M., Melnik, O., Lyakhovsky, V., Münchmeyer, J., Journeau, C., Soubestre, J., & Seydoux, L. *Under Review*.
 Deep seismo-volcanic tremors constrain the magma supply from the mantle. doi: [10.31223/X5HJ77](https://doi.org/10.31223/X5HJ77). [Preprint](https://eartharxiv.org/repository/view/15186/) at EarthArxiv.
 
-**Lu, W<sup>`*`</sup>**. TiMEpy: A Python Package for Analyzing Tidal Modulation of Fast and Slow Earthquakes. *Accepted*. doi: [10.31223/X5P77P](https://doi.org/10.31223/X5P77P). [Preprint](https://eartharxiv.org/repository/view/12945/) at EarthArXiv.
-
 <!-- **Lu, W<sup>`*`</sup>**. Global Predictability of Maximum Aftershock Magnitudes: Evaluating R-J and ETAS Models Across Operational Earthquake Forecasting.  *Under Review*.-->
 
 
@@ -15,6 +13,8 @@ Deep seismo-volcanic tremors constrain the magma supply from the mantle. doi: [1
 
 ### Peer-reviewed publications
 #### First-authored publications
+**Lu, W<sup>`*`</sup>**. TiMEpy: A Python Package for Analyzing Tidal Modulation of Fast and Slow Earthquakes. *Accepted*. doi: [10.31223/X5P77P](https://doi.org/10.31223/X5P77P). [Preprint](https://eartharxiv.org/repository/view/12945/) at EarthArXiv.
+
 **Lu, W<sup>`*`</sup>**., Ide, S., & Ren, C. (2026). Abrupt Suppression of Tectonic Tremors Outside the Stress Shadow of Mendocino Earthquakes.  *Geophysical Research Letters*; 53, e2026GL123699. doi: [10.1029/2026GL123699](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123699) ([pdf](https://www.dropbox.com/scl/fi/2c0vw18ey9jw7mii3tkyd/Lu_et_al_2026b_GRL_MTJ.pdf?rlkey=8mwjndnop6955slxdfwvogxkk&st=sep7scgj&dl=0))
 
 
