@@ -27,7 +27,7 @@ Deep seismo-volcanic tremors constrain the magma supply from the mantle. doi: [1
 
 **Lu, W**., Xue, L<sup>`*`</sup>., Yue, H., Zhuang., J, & Zhao, L. (2025). Exploring tidal modulation of seismicity in Southern California. *Journal of Geophysical Research: Solid Earth*; 130, e2025JB032249. doi: [10.1029/2025JB032249](https://doi.org/10.1029/2025JB032249) ([pdf](https://www.dropbox.com/scl/fi/ulxk4z63ac5u2e5jiejio/Lu_et_al_2025_JGR_Tidal_Modulation.pdf?rlkey=6eiu2jhkpl2cyju6rq81m15we&st=9gu83ijk&dl=0))
 
-**Lu, W**<sup>`*`</sup>., Ide, S., & Yue, H. (2025). Small-scale stress heterogeneity inferred from many anti-repeating earthquakes in Sierra Valley, Nevada. *Earth, Planets and Space*; 77(1), 142. doi: [10.1186/s40623-025-02273-y](https://earth-planets-space.springeropen.com/articles/10.1186/s40623-025-02273-y) ([pdf](https://www.dropbox.com/scl/fi/6ln9infuo6w04mxt6b2xj/Lu_et_al_2025_EPS_Anti-Repeating_Earthquakes.pdf?rlkey=p9nqnew6xc0cvv46d87vt48ic&st=8bag0389&dl=0))
+**Lu, W**<sup>`*`</sup>., Ide, S., & Yue, H. (2025). Small-scale stress heterogeneity inferred many anti-repeating earthquakes in Sierra Valley, Nevada. *Earth, Planets and Space*; 77(1), 142. doi: [10.1186/s40623-025-02273-y](https://earth-planets-space.springeropen.com/articles/10.1186/s40623-025-02273-y) ([pdf](https://www.dropbox.com/scl/fi/6ln9infuo6w04mxt6b2xj/Lu_et_al_2025_EPS_Anti-Repeating_Earthquakes.pdf?rlkey=p9nqnew6xc0cvv46d87vt48ic&st=8bag0389&dl=0))
 
 **Lu, W**<sup>`*`</sup>., Ide, S., & Yue, H. (2025). Feature of cascading rupture frequently observed in Northern California. *Communications Earth & Environment*; 6 (1), 167. doi: [10.1038/s43247-025-02138-y](https://doi.org/10.1038/s43247-025-02138-y) [Behind the Paper](https://communities.springernature.com/posts/unraveling-the-cascading-rupture-of-northern-california-earthquakes) ([pdf](https://www.dropbox.com/scl/fi/uomb4x78w79ytmhzewz0w/Lu_et_al_2025_CEE_Cascading_Rupture.pdf?rlkey=3o4vq9wg6ouw31f13ywqr3mzu&st=ta6l4jwz&dl=0))
 
@@ -36,18 +36,18 @@ Deep seismo-volcanic tremors constrain the magma supply from the mantle. doi: [1
 **Lu, W**., Zhou, Y., Zhao, Z., Yue, H<sup>`*`</sup>.,  & Zhou, S. (2022). Aftershock sequence of the 2017 M<sub>w</sub> 6.5 Jiuzhaigou, China earthquake monitored by an AsA network and its implication to fault structures and strength. *Geophysical Journal International*; 228 (3): 1763-1779. doi: [10.1093/gji/ggab443](https://doi.org/10.1093/gji/ggab443) ([pdf](https://www.dropbox.com/scl/fi/qavdu144pxbvojgl62sjb/Lu_et_al_2021_GJI_Earthquake_Sequence.pdf?rlkey=9juartas2r3fa53ei3ygmd4av&st=g2htuhjp&dl=0))
 
 #### Co-authored publications
-Yue. H<sup>`*`</sup>., **Lu, W**., & Li, G. (2026). Post-foreshock transient slip facilitates the mainshock occurring during the 2016 Kumamoto earthquake sequence: the fourth foreshock evolution mode. *Earth and Planetary Science Letters*; 681: 119905. doi: [10.1016/j.epsl.2026.119905](https://doi.org/10.1016/j.epsl.2026.119905)
+Yue. H<sup>`*`</sup>., **Lu, W**., & Li, G. (2026). Post-Foreshock Transient Slip in the 2016 Kumamoto Sequence: A Fourth Foreshock Mode. *Earth and Planetary Science Letters*; 681: 119905. doi: [10.1016/j.epsl.2026.119905](https://doi.org/10.1016/j.epsl.2026.119905)
 
 Chen, Q., Wang, L., Xue, L<sup>`*`</sup>., **Lu, W**., Li, Y<sup>`*`</sup>., Zhao, L., & Wu, Q. (2026). Analysis of seismic cluster distribution and focal mechanism characteristics in Changning shale gas field, Sichuan. *Chinese Journal of Geophysics (in Chinese)*. doi: [10.6038/cjg2025T0392](http://www.geophy.cn/article/doi/10.6038/cjg2025T0392)
 
-Zhao, Z., Xue, L<sup>`*`</sup>., Burgmann, R., Heimisson, E., **Lu, W**., Yue, H. (2025) Periodic seismicity modulations reveal important roles of pore fluid behaviors in controlling fast and slow earthquakes. *Science Advances*; 11. doi: [10.1126/sciadv.ady6350](https://www.science.org/doi/10.1126/sciadv.ady6350#tab-citations)
+Zhao, Z., Xue, L<sup>`*`</sup>., Burgmann, R., Heimisson, E., **Lu, W**., Yue, H. (2025) Tidal and hydrological seismicity modulations reveal pore fluid diffusion during earthquake nucleation. *Science Advances*; 11. doi: [10.1126/sciadv.ady6350](https://www.science.org/doi/10.1126/sciadv.ady6350#tab-citations)
 
 Yue, H<sup>`*`</sup>., Shen, Z.-K., Zhao, Z., Wang, T., Cao, B., Li, Z., Bao, X., Zhao, L., Song, X., Ge, Z., Ren, C., **Lu, W**., Zhang, Y., Liu-Zeng, J., Wang, M., Huang, Q., Zhou, S., & Xue, L. (2022). Rupture process of the 2021 M<sub>w</sub> 7.4 Maduo earthquake and implication for deformation mode of the Songpan-Ganzi terrane in Tibetan Plateau. *Proceedings of the National Academy of Sciences*; 119 (23): e2116445119. doi: [10.1073/pnas.2116445119](https://www.pnas.org/doi/10.1073/pnas.2116445119)
 
 
 Chang, Y., Liang, C., Cao, F., Zhou, L., Liao, J., **Lu, W**., & Wang, C. (2022). Seismic velocity structure for the Anninghe-Zemuhe fault zone by wave gradiometry analysis. *Chinese Journal of Geophysics (in Chinese)*; 65(8): 2886-2903, doi: [10.6038/cjg2022P0731](http://en.dzkx.org/article/doi/10.6038/cjg2022P0731)
 
-Yue, H<sup>`*`</sup>., Sun, J., Wang, M., Shen, Z., Li, M., Xue, L., **Lu, W**., Zhou, Y., Ren, C., & Lay, T. (2021). The 2019 Ridgecrest, California earthquake sequence: Evolution of seismic and aseismic slip on an orthogonal fault system. *Earth and Planetary Science Letters*; 570: 117066. doi: [10.1785/0220180046](https://doi.org/10.1016/j.epsl.2021.117066)
+Yue, H<sup>`*`</sup>., Sun, J., Wang, M., Shen, Z., Li, M., Xue, L., **Lu, W**., Zhou, Y., Ren, C., & Lay, T. (2021). The 2019 Ridgecrest, California earthquake sequence: Evolution of seismic and aseismic slip on an orthogonal fault system. *Earth and Planetary Science Letters*; 570: 117066. doi: [10.1016/j.epsl.2021.117066](https://doi.org/10.1016/j.epsl.2021.117066)
 * * *
 
 
