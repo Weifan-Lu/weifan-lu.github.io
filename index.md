@@ -25,6 +25,8 @@ I am interested in observational seismology and earthquake physics.
 ## News and Events
 **[2026.12] I was awarded the SSA Annual Meeting Early-Career Travel Grant**
 
+**[2026.11] I started my JSPS Postdoctoral Fellowship at the University of Tokyo, funded by a [Grant-in-Aid for JSPS Fellows](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26KF0206/)**
+
 **[2026.11] I gave a talk at IPGP, Paris, France**\
 Many thanks to the IPGP Seismology Group for hosting me, and especially to Dr. Gaspard Farge for the kind invitation and fruitful discussions.
 
