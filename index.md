@@ -23,6 +23,8 @@ I am interested in observational seismology and earthquake physics.
 ### [CV](./Weifan_Lu_202612.pdf)
 * * *
 ## News and Events
+**[2026.12] I was awarded the SSA Annual Meeting Early-Career Travel Grant**
+
 **[2026.11] I gave a talk at IPGP, Paris, France**\
 Many thanks to the IPGP Seismology Group for hosting me, and especially to Dr. Gaspard Farge for the kind invitation and fruitful discussions.
 
