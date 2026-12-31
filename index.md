@@ -127,3 +127,32 @@ I am in charge of earthquake detection and seismicity analysis
 
 **[2019.12] AGU at San Francisco**
 
+<!-- News: show the latest 10 items and fold the rest. Add new items at the top of the list; change "show" to adjust the number. -->
+<style>
+#older-news > summary { cursor: pointer; color: #267CB9; font-weight: bold; margin-bottom: 20px; }
+#older-news > summary:hover { color: #069; }
+#older-news .less, #older-news[open] .more { display: none; }
+#older-news[open] .less { display: inline; }
+</style>
+<script>
+(function () {
+  var show = 10;
+  var script = document.currentScript;
+  var heading = document.getElementById('news-and-events');
+  if (!heading || !script) return;
+  var count = 0, first = null, node = heading.nextElementSibling;
+  while (node && node !== script) {
+    if (node.tagName === 'P' && /^\s*\[\d{4}\.\d{2}\]/.test(node.textContent)) {
+      count += 1;
+      if (count === show + 1) first = node;
+    }
+    node = node.nextElementSibling;
+  }
+  if (!first) return;
+  var details = document.createElement('details');
+  details.id = 'older-news';
+  details.innerHTML = '<summary><span class="more">Show earlier news (' + (count - show) + ')</span><span class="less">Hide earlier news</span></summary>';
+  first.parentNode.insertBefore(details, first);
+  while (details.nextSibling && details.nextSibling !== script) details.appendChild(details.nextSibling);
+})();
+</script>
