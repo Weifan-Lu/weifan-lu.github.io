@@ -20,7 +20,7 @@ I am interested in observational seismology and earthquake physics.
 ### [Research](./research.html)  
 ### [Publications](./publications.html)  
 ### [Presentations](./presentations.html)  
-### [CV](./Weifan_Lu_202612.pdf)
+### [CV](./Weifan_Lu_202701.pdf)
 * * *
 ## News and Events
 **[2026.12] I was awarded the SSA Annual Meeting Early-Career Travel Grant**
