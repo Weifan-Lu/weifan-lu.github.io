@@ -3,6 +3,9 @@ layout: default
 ---
 
 ### Manuscripts in review/revision
+**Lu, W<sup>`*`</sup>**. *Submitted to Geophysical Research Letters*.
+Tidal 2–8 Hz Signals at the Gofar Transform Fault: Instrument Noise Rather Than Tremor.
+
 **Lu, W<sup>`*`</sup>**., Shapiro, N. M., Melnik, O., Lyakhovsky, V., Münchmeyer, J., Journeau, C., Soubestre, J., & Seydoux, L. *Under Review*.
 Deep seismo-volcanic tremors constrain the magma supply from the mantle. doi: [10.31223/X5HJ77](https://doi.org/10.31223/X5HJ77). [Preprint](https://eartharxiv.org/repository/view/15186/) at EarthArxiv.
 
